@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-print("hi ela")
-=======
 print("hi eya")
->>>>>>> feature2
+print("hi ela")
+
